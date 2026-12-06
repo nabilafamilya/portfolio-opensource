@@ -30,3 +30,9 @@ Dalam pembelajaran ini, saya telah mempraktikkan beberapa dasar penggunaan Git, 
 - Mengelola file menggunakan Git.
 - Membuat commit dengan pesan yang jelas.
 - Menghubungkan repositori lokal dengan GitHub.
+
+## Harapan
+
+Saya berharap dapat terus meningkatkan kemampuan di bidang teknologi,
+memahami pengembangan perangkat lunak Open Source, serta berkontribusi
+dalam proyek dan komunitas Open Source di masa mendatang.
