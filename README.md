@@ -22,3 +22,11 @@ Melalui pembelajaran Open Source, saya ingin:
 - Meningkatkan keterampilan menggunakan Linux dan Git.
 - Mampu mengelola proyek dengan GitHub.
 - Belajar berkolaborasi dan berbagi pengetahuan dengan pengguna lain.
+
+## Pengalaman Praktik
+
+Dalam pembelajaran ini, saya telah mempraktikkan beberapa dasar penggunaan Git, yaitu:
+- Membuat repositori Git lokal.
+- Mengelola file menggunakan Git.
+- Membuat commit dengan pesan yang jelas.
+- Menghubungkan repositori lokal dengan GitHub.
