@@ -14,3 +14,11 @@ Saya tertarik mempelajari teknologi Open Source, khususnya:
 - Kolaborasi dalam komunitas Open Source.
 
 Saya ingin terus mengembangkan kemampuan teknologi dan memahami bagaimana perangkat lunak Open Source dikembangkan bersama oleh komunitas.
+
+## Tujuan Pembelajaran
+
+Melalui pembelajaran Open Source, saya ingin:
+- Memahami konsep dan filosofi perangkat lunak Open Source.
+- Meningkatkan keterampilan menggunakan Linux dan Git.
+- Mampu mengelola proyek dengan GitHub.
+- Belajar berkolaborasi dan berbagi pengetahuan dengan pengguna lain.
